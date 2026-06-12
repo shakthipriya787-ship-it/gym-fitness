@@ -1,0 +1,402 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Dashboard - Stackly Gym</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<body>
+    <div class="dash-layout">
+        <aside class="dash-sidebar" id="dashSidebar">
+            <div class="sidebar-header">
+                <a href="index.html" class="logo"><img src="images/logo.webp" alt="IronForge" class="logo-img"></a>
+                <button class="sidebar-close" id="sidebarClose"><i class="fas fa-times"></i></button>
+            </div>
+            <div class="sidebar-user">
+                <div>
+                    <h4>Jessica Williams</h4>
+                    <p>Pro Member</p>
+                </div>
+            </div>
+            <nav class="sidebar-nav">
+                <a href="#dashboard" class="sidebar-link active" data-page="dashboard"><i class="fas fa-th-large"></i> Dashboard</a>
+                <a href="#schedule" class="sidebar-link" data-page="schedule"><i class="fas fa-calendar-alt"></i> My Schedule</a>
+                <a href="#workouts" class="sidebar-link" data-page="workouts"><i class="fas fa-running"></i> Workouts</a>
+                <a href="#payments" class="sidebar-link" data-page="payments"><i class="fas fa-credit-card"></i> Payments</a>
+                <a href="#profile" class="sidebar-link" data-page="profile"><i class="fas fa-user-cog"></i> Profile</a>
+            </nav>
+            <div class="sidebar-footer">
+                <a href="index.html" class="sidebar-link"><i class="fas fa-home"></i> Home</a>
+                <a href="login.html" class="sidebar-link"><i class="fas fa-sign-out-alt"></i> Logout</a>
+            </div>
+        </aside>
+
+        <main class="dash-main">
+            <header class="dash-header">
+                <button class="sidebar-toggle" id="sidebarToggle"><i class="fas fa-bars"></i></button>
+                <div class="dash-header-title">
+                    <h2>Dashboard</h2>
+                    <p>Welcome back, Jessica</p>
+                </div>
+                <div class="dash-header-actions">
+                    <button class="dash-notif"><i class="fas fa-bell"></i><span class="notif-dot"></span></button>
+                    <div class="dash-avatar">
+                        <span>Jessica</span>
+                    </div>
+                </div>
+            </header>
+
+            <div class="dash-content" id="dashContent">
+                <div class="dash-page active" id="page-dashboard">
+                    <div class="welcome-banner">
+                        <div class="welcome-text">
+                            <h2>Let's crush today's goals, Jessica!</h2>
+                            <p>You have a <strong>HIIT class</strong> at 5:00 PM today. Get ready!</p>
+                            <a href="#schedule" class="btn btn-primary btn-sm">View Schedule</a>
+                        </div>
+                        <div class="welcome-img">
+                            <i class="fas fa-dumbbell"></i>
+                        </div>
+                    </div>
+
+                    <div class="dash-stats">
+                        <div class="stat-card">
+                            <div class="stat-icon" style="background:rgba(249,115,22,0.1);color:var(--primary)">
+                                <i class="fas fa-crown"></i>
+                            </div>
+                            <div class="stat-info">
+                                <span class="stat-label">Membership</span>
+                                <span class="stat-value">Pro Plan</span>
+                                <span class="stat-change up">Active &bull; Renews Jul 10</span>
+                            </div>
+                        </div>
+                        <div class="stat-card">
+                            <div class="stat-icon" style="background:rgba(34,197,94,0.1);color:#22c55e">
+                                <i class="fas fa-calendar-check"></i>
+                            </div>
+                            <div class="stat-info">
+                                <span class="stat-label">Next Class</span>
+                                <span class="stat-value">HIIT</span>
+                                <span class="stat-change up">Today &bull; 5:00 PM</span>
+                            </div>
+                        </div>
+                        <div class="stat-card">
+                            <div class="stat-icon" style="background:rgba(59,130,246,0.1);color:#3b82f6">
+                                <i class="fas fa-fire"></i>
+                            </div>
+                            <div class="stat-info">
+                                <span class="stat-label">Day Streak</span>
+                                <span class="stat-value">12 Days</span>
+                                <span class="stat-change up">Best: 21 days</span>
+                            </div>
+                        </div>
+                        <div class="stat-card">
+                            <div class="stat-icon" style="background:rgba(168,85,247,0.1);color:#a855f7">
+                                <i class="fas fa-trophy"></i>
+                            </div>
+                            <div class="stat-info">
+                                <span class="stat-label">Classes This Month</span>
+                                <span class="stat-value">18</span>
+                                <span class="stat-change up">Goal: 20</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="dash-grid-2">
+                        <div class="dash-card">
+                            <div class="dash-card-header">
+                                <h3>Upcoming Classes</h3>
+                                <a href="#" class="dash-link">View All</a>
+                            </div>
+                            <div class="dash-timeline">
+                                <div class="timeline-item">
+                                    <div class="timeline-time">Today<br><span>5:00 PM</span></div>
+                                    <div class="timeline-content">
+                                        <h4>HIIT</h4>
+                                        <p>Emily Rodriguez &bull; Studio A</p>
+                                        <span class="badge badge-active">Upcoming</span>
+                                    </div>
+                                </div>
+                                <div class="timeline-item">
+                                    <div class="timeline-time">Tomorrow<br><span>8:00 AM</span></div>
+                                    <div class="timeline-content">
+                                        <h4>Yoga Flow</h4>
+                                        <p>Sarah Chen &bull; Studio B</p>
+                                        <span class="badge badge-active">Upcoming</span>
+                                    </div>
+                                </div>
+                                <div class="timeline-item">
+                                    <div class="timeline-time">Wed<br><span>10:00 AM</span></div>
+                                    <div class="timeline-content">
+                                        <h4>Strength Training</h4>
+                                        <p>Alex Morgan &bull; Main Floor</p>
+                                        <span class="badge badge-pending">Waitlisted</span>
+                                    </div>
+                                </div>
+                                <div class="timeline-item">
+                                    <div class="timeline-time">Fri<br><span>6:00 AM</span></div>
+                                    <div class="timeline-content">
+                                        <h4>Boxing</h4>
+                                        <p>Marcus Johnson &bull; Boxing Ring</p>
+                                        <span class="badge badge-active">Upcoming</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="dash-card">
+                            <div class="dash-card-header">
+                                <h3>Workout Progress</h3>
+                            </div>
+                            <div class="progress-list">
+                                <div class="progress-item">
+                                    <div class="progress-info">
+                                        <span>Weekly Goal</span>
+                                        <span>4 / 5 days</span>
+                                    </div>
+                                    <div class="progress-bar">
+                                        <div class="progress-fill" style="width:80%"></div>
+                                    </div>
+                                </div>
+                                <div class="progress-item">
+                                    <div class="progress-info">
+                                        <span>Cardio (This Week)</span>
+                                        <span>120 / 150 min</span>
+                                    </div>
+                                    <div class="progress-bar">
+                                        <div class="progress-fill" style="width:75%;background:var(--gradient)"></div>
+                                    </div>
+                                </div>
+                                <div class="progress-item">
+                                    <div class="progress-info">
+                                        <span>Strength Sessions</span>
+                                        <span>3 / 4 sessions</span>
+                                    </div>
+                                    <div class="progress-bar">
+                                        <div class="progress-fill" style="width:65%;background:linear-gradient(135deg,#3b82f6,#8b5cf6)"></div>
+                                    </div>
+                                </div>
+                                <div class="progress-item">
+                                    <div class="progress-info">
+                                        <span>Water Intake</span>
+                                        <span>5 / 8 glasses</span>
+                                    </div>
+                                    <div class="progress-bar">
+                                        <div class="progress-fill" style="width:60%;background:linear-gradient(135deg,#06b6d4,#3b82f6)"></div>
+                                    </div>
+                                </div>
+                            </div>
+                            <div style="margin-top:16px">
+                                <button class="btn btn-outline btn-full btn-sm">Log Today's Workout</button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="dash-grid-2">
+                        <div class="dash-card">
+                            <div class="dash-card-header">
+                                <h3>Recent Activity</h3>
+                            </div>
+                            <div class="dash-activity">
+                                <div class="activity-item">
+                                    <div class="activity-icon" style="background:rgba(34,197,94,0.1);color:#22c55e"><i class="fas fa-check-circle"></i></div>
+                                    <div class="activity-info">
+                                        <p>Completed <strong>Strength Training</strong> - 45 min</p>
+                                        <span>Yesterday at 6:45 AM</span>
+                                    </div>
+                                </div>
+                                <div class="activity-item">
+                                    <div class="activity-icon" style="background:rgba(59,130,246,0.1);color:#3b82f6"><i class="fas fa-credit-card"></i></div>
+                                    <div class="activity-info">
+                                        <p><strong>Pro Plan</strong> payment of $59.00 confirmed</p>
+                                        <span>Jun 1, 2026</span>
+                                    </div>
+                                </div>
+                                <div class="activity-item">
+                                    <div class="activity-icon" style="background:rgba(249,115,22,0.1);color:var(--primary)"><i class="fas fa-trophy"></i></div>
+                                    <div class="activity-info">
+                                        <p>Reached <strong>12-day streak!</strong> Keep it up!</p>
+                                        <span>3 days ago</span>
+                                    </div>
+                                </div>
+                                <div class="activity-item">
+                                    <div class="activity-icon" style="background:rgba(168,85,247,0.1);color:#a855f7"><i class="fas fa-user-plus"></i></div>
+                                    <div class="activity-info">
+                                        <p>Booked <strong>Boxing</strong> class with Marcus Johnson</p>
+                                        <span>5 days ago</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="dash-card">
+                            <div class="dash-card-header">
+                                <h3>Quick Actions</h3>
+                            </div>
+                            <div class="quick-actions">
+                                <a href="#" class="quick-action">
+                                    <div class="qa-icon" style="background:rgba(249,115,22,0.1);color:var(--primary)"><i class="fas fa-calendar-plus"></i></div>
+                                    <span>Book a Class</span>
+                                </a>
+                                <a href="#" class="quick-action">
+                                    <div class="qa-icon" style="background:rgba(34,197,94,0.1);color:#22c55e"><i class="fas fa-user-friends"></i></div>
+                                    <span>Personal Training</span>
+                                </a>
+                                <a href="#" class="quick-action">
+                                    <div class="qa-icon" style="background:rgba(59,130,246,0.1);color:#3b82f6"><i class="fas fa-apple-alt"></i></div>
+                                    <span>Meal Plan</span>
+                                </a>
+                                <a href="#" class="quick-action">
+                                    <div class="qa-icon" style="background:rgba(168,85,247,0.1);color:#a855f7"><i class="fas fa-headset"></i></div>
+                                    <span>Contact Support</span>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="dash-page" id="page-schedule">
+                    <div class="dash-card">
+                        <div class="dash-card-header">
+                            <h3>My Schedule</h3>
+                            <button class="btn btn-primary btn-sm">+ Book Class</button>
+                        </div>
+                        <div class="dash-table-wrap">
+                            <table class="dash-table">
+                                <thead>
+                                    <tr><th>Day</th><th>Time</th><th>Class</th><th>Trainer</th><th>Status</th><th>Action</th></tr>
+                                </thead>
+                                <tbody>
+                                    <tr><td>Monday</td><td>6:00 AM</td><td>Strength Training</td><td>Alex Morgan</td><td><span class="badge badge-active">Booked</span></td><td><button class="dash-action-btn"><i class="fas fa-times" style="color:#ef4444"></i></button></td></tr>
+                                    <tr><td>Wednesday</td><td>10:00 AM</td><td>HIIT</td><td>Emily Rodriguez</td><td><span class="badge badge-pending">Waitlisted</span></td><td><button class="dash-action-btn"><i class="fas fa-times" style="color:#ef4444"></i></button></td></tr>
+                                    <tr><td>Friday</td><td>6:00 AM</td><td>Boxing</td><td>Marcus Johnson</td><td><span class="badge badge-active">Booked</span></td><td><button class="dash-action-btn"><i class="fas fa-times" style="color:#ef4444"></i></button></td></tr>
+                                </tbody>
+                            </table>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="dash-page" id="page-workouts">
+                    <div class="dash-card">
+                        <div class="dash-card-header">
+                            <h3>Workout History</h3>
+                            <button class="btn btn-primary btn-sm">Log Workout</button>
+                        </div>
+                        <div class="dash-table-wrap">
+                            <table class="dash-table">
+                                <thead>
+                                    <tr><th>Date</th><th>Workout</th><th>Duration</th><th>Calories</th><th>Trainer</th><th>Notes</th></tr>
+                                </thead>
+                                <tbody>
+                                    <tr><td>Jun 11</td><td>Strength Training</td><td>45 min</td><td>320</td><td>Alex Morgan</td><td>PR on deadlift!</td></tr>
+                                    <tr><td>Jun 10</td><td>HIIT</td><td>30 min</td><td>410</td><td>Emily Rodriguez</td><td>Great session</td></tr>
+                                    <tr><td>Jun 8</td><td>Yoga Flow</td><td>60 min</td><td>180</td><td>Sarah Chen</td><td>Felt flexible</td></tr>
+                                    <tr><td>Jun 7</td><td>Boxing</td><td>50 min</td><td>520</td><td>Marcus Johnson</td><td>Improved technique</td></tr>
+                                    <tr><td>Jun 6</td><td>Strength Training</td><td>45 min</td><td>300</td><td>Alex Morgan</td><td>Leg day</td></tr>
+                                    <tr><td>Jun 5</td><td>Spinning</td><td>45 min</td><td>480</td><td>Emily Rodriguez</td><td>New record!</td></tr>
+                                </tbody>
+                            </table>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="dash-page" id="page-payments">
+                    <div class="dash-card">
+                        <div class="dash-card-header">
+                            <h3>Payment History</h3>
+                            <button class="btn btn-outline btn-sm">Download All</button>
+                        </div>
+                        <div class="dash-table-wrap">
+                            <table class="dash-table">
+                                <thead>
+                                    <tr><th>Invoice</th><th>Plan</th><th>Amount</th><th>Date</th><th>Method</th><th>Status</th></tr>
+                                </thead>
+                                <tbody>
+                                    <tr><td>#INV-001</td><td>Pro Plan</td><td>$59.00</td><td>Jun 1, 2026</td><td>Visa *4242</td><td><span class="badge badge-active">Paid</span></td></tr>
+                                    <tr><td>#INV-002</td><td>Pro Plan</td><td>$59.00</td><td>May 1, 2026</td><td>Visa *4242</td><td><span class="badge badge-active">Paid</span></td></tr>
+                                    <tr><td>#INV-003</td><td>Pro Plan</td><td>$59.00</td><td>Apr 1, 2026</td><td>Mastercard *5678</td><td><span class="badge badge-active">Paid</span></td></tr>
+                                    <tr><td>#INV-004</td><td>Pro Plan</td><td>$59.00</td><td>Mar 1, 2026</td><td>Mastercard *5678</td><td><span class="badge badge-active">Paid</span></td></tr>
+                                    <tr><td>#INV-005</td><td>Pro Plan</td><td>$49.00</td><td>Feb 1, 2026</td><td>Visa *4242</td><td><span class="badge badge-active">Paid</span></td></tr>
+                                </tbody>
+                            </table>
+                        </div>
+                    </div>
+
+                    <div class="dash-card" style="margin-top:24px">
+                        <div class="dash-card-header">
+                            <h3>Payment Method</h3>
+                            <button class="btn btn-outline btn-sm">Change</button>
+                        </div>
+                        <div class="saved-card">
+                            <i class="fab fa-cc-visa" style="color:#3b82f6;font-size:2rem"></i>
+                            <div>
+                                <p><strong>Visa ending in 4242</strong></p>
+                                <p style="color:var(--text-muted);font-size:0.85rem">Expires 12/2028</p>
+                            </div>
+                            <span class="badge badge-active">Default</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="dash-page" id="page-profile">
+                    <div class="dash-card">
+                        <div class="dash-card-header">
+                            <h3>Profile Settings</h3>
+                        </div>
+                        <div class="profile-avatar-section">
+                            <div>
+                                <h4>User</h4>
+                                <p>Member since March 2024</p>
+                                <button class="btn btn-outline btn-sm">Change Photo</button>
+                            </div>
+                        </div>
+                        <div class="settings-grid">
+                            <div class="form-group">
+                                <label>Full Name</label>
+                                <input type="text" placeholder="Your full name">
+                            </div>
+                            <div class="form-group">
+                                <label>Email</label>
+                                <input type="email" placeholder="your@email.com">
+                            </div>
+                            <div class="form-group">
+                                <label>Phone</label>
+                                <input type="text" placeholder="(555) 000-0000">
+                            </div>
+                            <div class="form-group">
+                                <label>Date of Birth</label>
+                                <input type="date">
+                            </div>
+                        </div>
+                        <div class="settings-section" style="margin-top:24px">
+                            <h4>Fitness Goals</h4>
+                            <div class="settings-grid">
+                                <div class="form-group">
+                                    <label>Goal Type</label>
+                                    <select class="dash-select">
+                                        <option>Weight Loss</option>
+                                        <option>Muscle Building</option>
+                                        <option>General Fitness</option>
+                                        <option>Endurance</option>
+                                    </select>
+                                </div>
+                                <div class="form-group">
+                                    <label>Target Weight</label>
+                                    <input type="text" placeholder="e.g. 165 lbs">
+                                </div>
+                                <div class="form-group">
+                                    <label>Weekly Goal</label>
+                                    <input type="text" placeholder="e.g. 5 days/week">
+                                </div>
+                            </div>
+                        </div>
+                        <button class="btn btn-primary" style="margin-top:24px">Save Changes</button>
+                    </div>
+                </div>
+            </div>
+        </main>
+    </div>
+
+    <script src="js/dashboard.js"></script>
+</body>
+</html>

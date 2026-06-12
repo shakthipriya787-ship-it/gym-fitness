@@ -1,0 +1,382 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Admin Dashboard - IronForge Gym</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<body>
+    <div class="dash-layout">
+        <aside class="dash-sidebar" id="dashSidebar">
+            <div class="sidebar-header">
+                <a href="index.html" class="logo"><img src="images/logo.webp" alt="IronForge" class="logo-img"></a>
+                <button class="sidebar-close" id="sidebarClose"><i class="fas fa-times"></i></button>
+            </div>
+            <div class="sidebar-user">
+                <div>
+                    <h4>Admin Panel</h4>
+                    <p>Super Admin</p>
+                </div>
+            </div>
+            <nav class="sidebar-nav">
+                <a href="#dashboard" class="sidebar-link active" data-page="dashboard"><i class="fas fa-th-large"></i> Dashboard</a>
+                <a href="#members" class="sidebar-link" data-page="members"><i class="fas fa-users"></i> Members</a>
+                <a href="#classes" class="sidebar-link" data-page="classes"><i class="fas fa-dumbbell"></i> Classes</a>
+                <a href="#trainers" class="sidebar-link" data-page="trainers"><i class="fas fa-chalkboard-teacher"></i> Trainers</a>
+                <a href="#schedule" class="sidebar-link" data-page="schedule"><i class="fas fa-calendar-alt"></i> Schedule</a>
+                <a href="#payments" class="sidebar-link" data-page="payments"><i class="fas fa-credit-card"></i> Payments</a>
+                <a href="#settings" class="sidebar-link" data-page="settings"><i class="fas fa-cog"></i> Settings</a>
+            </nav>
+            <div class="sidebar-footer">
+                <a href="login.html" class="sidebar-link"><i class="fas fa-sign-out-alt"></i> Logout</a>
+            </div>
+        </aside>
+
+        <main class="dash-main">
+            <header class="dash-header">
+                <button class="sidebar-toggle" id="sidebarToggle"><i class="fas fa-bars"></i></button>
+                <div class="dash-header-title">
+                    <h2>Dashboard</h2>
+                    <p>Welcome back, Admin</p>
+                </div>
+                <div class="dash-header-actions">
+                    <button class="dash-notif"><i class="fas fa-bell"></i><span class="notif-dot"></span></button>
+                    <div class="dash-avatar">
+                        <span>Admin</span>
+                    </div>
+                </div>
+            </header>
+
+            <div class="dash-content" id="dashContent">
+                <div class="dash-page active" id="page-dashboard">
+                    <div class="dash-stats">
+                        <div class="stat-card">
+                            <div class="stat-icon" style="background:rgba(249,115,22,0.1);color:var(--primary)">
+                                <i class="fas fa-users"></i>
+                            </div>
+                            <div class="stat-info">
+                                <span class="stat-label">Total Members</span>
+                                <span class="stat-value">1,248</span>
+                                <span class="stat-change up"><i class="fas fa-arrow-up"></i> 12%</span>
+                            </div>
+                        </div>
+                        <div class="stat-card">
+                            <div class="stat-icon" style="background:rgba(34,197,94,0.1);color:#22c55e">
+                                <i class="fas fa-chalkboard-teacher"></i>
+                            </div>
+                            <div class="stat-info">
+                                <span class="stat-label">Trainers</span>
+                                <span class="stat-value">24</span>
+                                <span class="stat-change up"><i class="fas fa-arrow-up"></i> 4%</span>
+                            </div>
+                        </div>
+                        <div class="stat-card">
+                            <div class="stat-icon" style="background:rgba(59,130,246,0.1);color:#3b82f6">
+                                <i class="fas fa-dollar-sign"></i>
+                            </div>
+                            <div class="stat-info">
+                                <span class="stat-label">Monthly Revenue</span>
+                                <span class="stat-value">$48,250</span>
+                                <span class="stat-change up"><i class="fas fa-arrow-up"></i> 8.2%</span>
+                            </div>
+                        </div>
+                        <div class="stat-card">
+                            <div class="stat-icon" style="background:rgba(168,85,247,0.1);color:#a855f7">
+                                <i class="fas fa-calendar-check"></i>
+                            </div>
+                            <div class="stat-info">
+                                <span class="stat-label">Active Classes</span>
+                                <span class="stat-value">32</span>
+                                <span class="stat-change down"><i class="fas fa-arrow-down"></i> 2%</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="dash-grid-2">
+                        <div class="dash-card">
+                            <div class="dash-card-header">
+                                <h3>Recent Members</h3>
+                                <a href="#" class="dash-link">View All</a>
+                            </div>
+                            <div class="dash-table-wrap">
+                                <table class="dash-table">
+                                    <thead>
+                                        <tr><th>Name</th><th>Plan</th><th>Status</th><th>Joined</th></tr>
+                                    </thead>
+                                    <tbody>
+                                        <tr><td><div class="dash-user-cell">Jessica Williams</div></td><td>Pro</td><td><span class="badge badge-active">Active</span></td><td>2 days ago</td></tr>
+                                        <tr><td><div class="dash-user-cell">David Park</div></td><td>Elite</td><td><span class="badge badge-active">Active</span></td><td>5 days ago</td></tr>
+                                        <tr><td><div class="dash-user-cell">Amanda Foster</div></td><td>Starter</td><td><span class="badge badge-pending">Pending</span></td><td>1 week ago</td></tr>
+                                        <tr><td><div class="dash-user-cell">Michael Chen</div></td><td>Pro</td><td><span class="badge badge-active">Active</span></td><td>1 week ago</td></tr>
+                                        <tr><td><div class="dash-user-cell">Sarah Johnson</div></td><td>Elite</td><td><span class="badge badge-expired">Expired</span></td><td>2 weeks ago</td></tr>
+                                    </tbody>
+                                </table>
+                            </div>
+                        </div>
+                        <div class="dash-card">
+                            <div class="dash-card-header">
+                                <h3>Revenue Overview</h3>
+                                <select class="dash-select"><option>This Month</option><option>Last Month</option><option>This Year</option></select>
+                            </div>
+                            <div class="chart-placeholder">
+                                <div class="chart-bars">
+                                    <div class="chart-bar" style="height:60%"></div>
+                                    <div class="chart-bar" style="height:45%"></div>
+                                    <div class="chart-bar" style="height:70%"></div>
+                                    <div class="chart-bar" style="height:50%"></div>
+                                    <div class="chart-bar" style="height:85%"></div>
+                                    <div class="chart-bar" style="height:65%"></div>
+                                    <div class="chart-bar" style="height:90%"></div>
+                                    <div class="chart-bar" style="height:75%"></div>
+                                    <div class="chart-bar" style="height:55%"></div>
+                                    <div class="chart-bar" style="height:80%"></div>
+                                    <div class="chart-bar" style="height:70%"></div>
+                                    <div class="chart-bar" style="height:95%"></div>
+                                </div>
+                                <div class="chart-labels">
+                                    <span>Jan</span><span>Feb</span><span>Mar</span><span>Apr</span><span>May</span><span>Jun</span>
+                                    <span>Jul</span><span>Aug</span><span>Sep</span><span>Oct</span><span>Nov</span><span>Dec</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="dash-grid-2">
+                        <div class="dash-card">
+                            <div class="dash-card-header">
+                                <h3>Today's Schedule</h3>
+                                <a href="#" class="dash-link">Manage</a>
+                            </div>
+                            <div class="dash-timeline">
+                                <div class="timeline-item">
+                                    <div class="timeline-time">6:00 AM</div>
+                                    <div class="timeline-content">
+                                        <h4>Strength Training</h4>
+                                        <p>Alex Morgan &bull; 12 members</p>
+                                    </div>
+                                </div>
+                                <div class="timeline-item">
+                                    <div class="timeline-time">8:00 AM</div>
+                                    <div class="timeline-content">
+                                        <h4>Yoga Flow</h4>
+                                        <p>Sarah Chen &bull; 8 members</p>
+                                    </div>
+                                </div>
+                                <div class="timeline-item">
+                                    <div class="timeline-time">10:00 AM</div>
+                                    <div class="timeline-content">
+                                        <h4>HIIT</h4>
+                                        <p>Emily Rodriguez &bull; 15 members</p>
+                                    </div>
+                                </div>
+                                <div class="timeline-item">
+                                    <div class="timeline-time">5:00 PM</div>
+                                    <div class="timeline-content">
+                                        <h4>CrossFit</h4>
+                                        <p>Alex Morgan &bull; 20 members</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="dash-card">
+                            <div class="dash-card-header">
+                                <h3>Recent Activity</h3>
+                            </div>
+                            <div class="dash-activity">
+                                <div class="activity-item">
+                                    <div class="activity-icon" style="background:rgba(34,197,94,0.1);color:#22c55e"><i class="fas fa-user-plus"></i></div>
+                                    <div class="activity-info">
+                                        <p><strong>Jessica Williams</strong> joined Pro plan</p>
+                                        <span>2 hours ago</span>
+                                    </div>
+                                </div>
+                                <div class="activity-item">
+                                    <div class="activity-icon" style="background:rgba(59,130,246,0.1);color:#3b82f6"><i class="fas fa-credit-card"></i></div>
+                                    <div class="activity-info">
+                                        <p><strong>David Park</strong> renewed Elite membership</p>
+                                        <span>5 hours ago</span>
+                                    </div>
+                                </div>
+                                <div class="activity-item">
+                                    <div class="activity-icon" style="background:rgba(249,115,22,0.1);color:var(--primary)"><i class="fas fa-calendar-plus"></i></div>
+                                    <div class="activity-info">
+                                        <p>New <strong>Boxing</strong> class added to schedule</p>
+                                        <span>1 day ago</span>
+                                    </div>
+                                </div>
+                                <div class="activity-item">
+                                    <div class="activity-icon" style="background:rgba(239,68,68,0.1);color:#ef4444"><i class="fas fa-user-minus"></i></div>
+                                    <div class="activity-info">
+                                        <p><strong>Mark Taylor</strong> cancelled membership</p>
+                                        <span>2 days ago</span>
+                                    </div>
+                                </div>
+                                <div class="activity-item">
+                                    <div class="activity-icon" style="background:rgba(168,85,247,0.1);color:#a855f7"><i class="fas fa-star"></i></div>
+                                    <div class="activity-info">
+                                        <p><strong>Sarah Chen</strong> received 5-star review</p>
+                                        <span>2 days ago</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="dash-page" id="page-members">
+                    <div class="dash-card">
+                        <div class="dash-card-header">
+                            <h3>All Members</h3>
+                            <div class="dash-card-actions">
+                                <input type="text" class="dash-search" placeholder="Search members...">
+                                <button class="btn btn-primary btn-sm">+ Add Member</button>
+                            </div>
+                        </div>
+                        <div class="dash-table-wrap">
+                            <table class="dash-table">
+                                <thead>
+                                    <tr><th>Member</th><th>Email</th><th>Plan</th><th>Status</th><th>Joined</th><th>Action</th></tr>
+                                </thead>
+                                <tbody>
+                                    <tr><td><div class="dash-user-cell">Jessica Williams</div></td><td>jessica@email.com</td><td>Pro</td><td><span class="badge badge-active">Active</span></td><td>Jun 10, 2026</td><td><button class="dash-action-btn"><i class="fas fa-ellipsis-v"></i></button></td></tr>
+                                    <tr><td><div class="dash-user-cell">David Park</div></td><td>david@email.com</td><td>Elite</td><td><span class="badge badge-active">Active</span></td><td>Jun 7, 2026</td><td><button class="dash-action-btn"><i class="fas fa-ellipsis-v"></i></button></td></tr>
+                                    <tr><td><div class="dash-user-cell">Amanda Foster</div></td><td>amanda@email.com</td><td>Starter</td><td><span class="badge badge-pending">Pending</span></td><td>Jun 5, 2026</td><td><button class="dash-action-btn"><i class="fas fa-ellipsis-v"></i></button></td></tr>
+                                    <tr><td><div class="dash-user-cell">Michael Chen</div></td><td>michael@email.com</td><td>Pro</td><td><span class="badge badge-active">Active</span></td><td>Jun 3, 2026</td><td><button class="dash-action-btn"><i class="fas fa-ellipsis-v"></i></button></td></tr>
+                                    <tr><td><div class="dash-user-cell">Sarah Johnson</div></td><td>sarah@email.com</td><td>Elite</td><td><span class="badge badge-expired">Expired</span></td><td>May 28, 2026</td><td><button class="dash-action-btn"><i class="fas fa-ellipsis-v"></i></button></td></tr>
+                                </tbody>
+                            </table>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="dash-page" id="page-classes">
+                    <div class="dash-card">
+                        <div class="dash-card-header">
+                            <h3>Manage Classes</h3>
+                            <button class="btn btn-primary btn-sm">+ Add Class</button>
+                        </div>
+                        <div class="dash-table-wrap">
+                            <table class="dash-table">
+                                <thead>
+                                    <tr><th>Class</th><th>Trainer</th><th>Capacity</th><th>Enrolled</th><th>Status</th><th>Action</th></tr>
+                                </thead>
+                                <tbody>
+                                    <tr><td>Strength Training</td><td>Alex Morgan</td><td>20</td><td>18</td><td><span class="badge badge-active">Active</span></td><td><button class="dash-action-btn"><i class="fas fa-ellipsis-v"></i></button></td></tr>
+                                    <tr><td>Yoga Flow</td><td>Sarah Chen</td><td>15</td><td>12</td><td><span class="badge badge-active">Active</span></td><td><button class="dash-action-btn"><i class="fas fa-ellipsis-v"></i></button></td></tr>
+                                    <tr><td>HIIT</td><td>Emily Rodriguez</td><td>25</td><td>22</td><td><span class="badge badge-active">Active</span></td><td><button class="dash-action-btn"><i class="fas fa-ellipsis-v"></i></button></td></tr>
+                                    <tr><td>Boxing</td><td>Marcus Johnson</td><td>16</td><td>16</td><td><span class="badge badge-active">Full</span></td><td><button class="dash-action-btn"><i class="fas fa-ellipsis-v"></i></button></td></tr>
+                                    <tr><td>CrossFit</td><td>Alex Morgan</td><td>20</td><td>14</td><td><span class="badge badge-pending">Pending</span></td><td><button class="dash-action-btn"><i class="fas fa-ellipsis-v"></i></button></td></tr>
+                                </tbody>
+                            </table>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="dash-page" id="page-trainers">
+                    <div class="dash-card">
+                        <div class="dash-card-header">
+                            <h3>Trainers</h3>
+                            <button class="btn btn-primary btn-sm">+ Add Trainer</button>
+                        </div>
+                        <div class="dash-table-wrap">
+                            <table class="dash-table">
+                                <thead>
+                                    <tr><th>Trainer</th><th>Specialty</th><th>Classes</th><th>Rating</th><th>Status</th><th>Action</th></tr>
+                                </thead>
+                                <tbody>
+                                    <tr><td><div class="dash-user-cell">Alex Morgan</div></td><td>Strength & Conditioning</td><td>6</td><td>4.9 <i class="fas fa-star" style="color:#fbbf24;font-size:0.75rem"></i></td><td><span class="badge badge-active">Active</span></td><td><button class="dash-action-btn"><i class="fas fa-ellipsis-v"></i></button></td></tr>
+                                    <tr><td><div class="dash-user-cell">Sarah Chen</div></td><td>Yoga & Pilates</td><td>5</td><td>5.0 <i class="fas fa-star" style="color:#fbbf24;font-size:0.75rem"></i></td><td><span class="badge badge-active">Active</span></td><td><button class="dash-action-btn"><i class="fas fa-ellipsis-v"></i></button></td></tr>
+                                    <tr><td><div class="dash-user-cell">Marcus Johnson</div></td><td>Boxing & MMA</td><td>4</td><td>4.8 <i class="fas fa-star" style="color:#fbbf24;font-size:0.75rem"></i></td><td><span class="badge badge-active">Active</span></td><td><button class="dash-action-btn"><i class="fas fa-ellipsis-v"></i></button></td></tr>
+                                    <tr><td><div class="dash-user-cell">Emily Rodriguez</div></td><td>HIIT & Cardio</td><td>5</td><td>4.7 <i class="fas fa-star" style="color:#fbbf24;font-size:0.75rem"></i></td><td><span class="badge badge-active">Active</span></td><td><button class="dash-action-btn"><i class="fas fa-ellipsis-v"></i></button></td></tr>
+                                </tbody>
+                            </table>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="dash-page" id="page-schedule">
+                    <div class="dash-card">
+                        <div class="dash-card-header">
+                            <h3>Weekly Schedule</h3>
+                            <button class="btn btn-primary btn-sm">+ Add Session</button>
+                        </div>
+                        <div class="dash-table-wrap">
+                            <table class="dash-table">
+                                <thead>
+                                    <tr><th>Day</th><th>Time</th><th>Class</th><th>Trainer</th><th>Room</th><th>Action</th></tr>
+                                </thead>
+                                <tbody>
+                                    <tr><td>Monday</td><td>6:00 AM</td><td>Strength Training</td><td>Alex Morgan</td><td>Studio A</td><td><button class="dash-action-btn"><i class="fas fa-ellipsis-v"></i></button></td></tr>
+                                    <tr><td>Monday</td><td>8:00 AM</td><td>Yoga Flow</td><td>Sarah Chen</td><td>Studio B</td><td><button class="dash-action-btn"><i class="fas fa-ellipsis-v"></i></button></td></tr>
+                                    <tr><td>Tuesday</td><td>7:00 AM</td><td>CrossFit</td><td>Alex Morgan</td><td>Main Floor</td><td><button class="dash-action-btn"><i class="fas fa-ellipsis-v"></i></button></td></tr>
+                                    <tr><td>Wednesday</td><td>10:00 AM</td><td>HIIT</td><td>Emily Rodriguez</td><td>Studio A</td><td><button class="dash-action-btn"><i class="fas fa-ellipsis-v"></i></button></td></tr>
+                                    <tr><td>Friday</td><td>6:00 AM</td><td>Boxing</td><td>Marcus Johnson</td><td>Boxing Ring</td><td><button class="dash-action-btn"><i class="fas fa-ellipsis-v"></i></button></td></tr>
+                                </tbody>
+                            </table>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="dash-page" id="page-payments">
+                    <div class="dash-card">
+                        <div class="dash-card-header">
+                            <h3>Payment Transactions</h3>
+                            <div class="dash-card-actions">
+                                <select class="dash-select"><option>All Plans</option><option>Starter</option><option>Pro</option><option>Elite</option></select>
+                            </div>
+                        </div>
+                        <div class="dash-table-wrap">
+                            <table class="dash-table">
+                                <thead>
+                                    <tr><th>Transaction ID</th><th>Member</th><th>Plan</th><th>Amount</th><th>Date</th><th>Status</th></tr>
+                                </thead>
+                                <tbody>
+                                    <tr><td>#INV-001</td><td>Jessica Williams</td><td>Pro</td><td>$59.00</td><td>Jun 10, 2026</td><td><span class="badge badge-active">Paid</span></td></tr>
+                                    <tr><td>#INV-002</td><td>David Park</td><td>Elite</td><td>$99.00</td><td>Jun 7, 2026</td><td><span class="badge badge-active">Paid</span></td></tr>
+                                    <tr><td>#INV-003</td><td>Amanda Foster</td><td>Starter</td><td>$29.00</td><td>Jun 5, 2026</td><td><span class="badge badge-pending">Pending</span></td></tr>
+                                    <tr><td>#INV-004</td><td>Michael Chen</td><td>Pro</td><td>$59.00</td><td>Jun 3, 2026</td><td><span class="badge badge-active">Paid</span></td></tr>
+                                    <tr><td>#INV-005</td><td>Sarah Johnson</td><td>Elite</td><td>$99.00</td><td>May 28, 2026</td><td><span class="badge badge-expired">Overdue</span></td></tr>
+                                </tbody>
+                            </table>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="dash-page" id="page-settings">
+                    <div class="dash-card">
+                        <div class="dash-card-header">
+                            <h3>Settings</h3>
+                        </div>
+                        <div class="settings-section">
+                            <h4>Gym Information</h4>
+                            <div class="settings-grid">
+                                <div class="form-group">
+                                    <label>Gym Name</label>
+                                    <input type="text" value="Stackly Gym">
+                                </div>
+                                <div class="form-group">
+                                    <label>Email</label>
+                                    <input type="email" value="info@stacklygym.com">
+                                </div>
+                                <div class="form-group">
+                                    <label>Phone</label>
+                                    <input type="text" value="(555) 123-4567">
+                                </div>
+                                <div class="form-group">
+                                    <label>Address</label>
+                                    <input type="text" value="123 Fitness Blvd, New York, NY 10001">
+                                </div>
+                            </div>
+                            <button class="btn btn-primary">Save Changes</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </main>
+    </div>
+
+    <script src="js/dashboard.js"></script>
+</body>
+</html>
